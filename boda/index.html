@@ -13,10 +13,10 @@
   <link rel="preload" href="../letras/jost-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../letras/jost-600.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../letras/eb-garamond-400.woff2" as="font" type="font/woff2" crossorigin>
-  <script type="module" crossorigin src="../assets/boda-BCY0u-bU.js"></script>
+  <script type="module" crossorigin src="../assets/boda-954M52y6.js"></script>
   <link rel="modulepreload" crossorigin href="../assets/comun-Ch9HaGsL.js">
   <link rel="modulepreload" crossorigin href="../assets/DrawSVGPlugin-DZx09RUE.js">
-  <link rel="stylesheet" crossorigin href="../assets/boda-DfNbh76O.css">
+  <link rel="stylesheet" crossorigin href="../assets/boda-Dd4r8Omj.css">
 </head>
 <body>
   <div class="sobre" data-sobre>
@@ -85,11 +85,35 @@
     <section class="regalos">
       <h2 class="titulo reveal">Regalos</h2>
       <p class="reveal">Tu presencia es lo más importante. Si además querés hacernos un regalo, este es nuestro alias.</p>
-      <div class="alias reveal">
-        <p><strong data-alias></strong><span data-titular></span></p>
-        <button type="button" data-copiar>Copiar alias</button>
-      </div>
+      <article class="compartido reveal" data-compartido>
+        <img alt="" loading="lazy" decoding="async">
+        <div class="compartido-info">
+          <h3 data-c-nombre></h3>
+          <div class="barra" data-c-barra role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Lo que llevamos juntado"></div>
+          <p class="compartido-texto" data-c-texto></p>
+          <div class="alias">
+            <p><strong data-alias></strong><span data-titular></span></p>
+            <button type="button" data-copiar>Copiar alias</button>
+          </div>
+          <a class="enlace" data-c-aviso target="_blank" rel="noopener">Avisar que aportamos</a>
+        </div>
+      </article>
+      <h3 class="lista-titulo reveal">O elegí algo de la lista</h3>
+      <ul class="regalos-lista" data-regalos></ul>
     </section>
+
+    <dialog class="confirmar-regalo" data-dialogo closedby="any">
+      <form method="dialog">
+        <p>Vas a regalar</p>
+        <h3 data-d-regalo></h3>
+        <label>¿De parte de quién?<input name="de" required autocomplete="name" maxlength="80"></label>
+        <div class="dialogo-botones">
+          <button type="button" class="enlace" data-d-cancelar>Volver</button>
+          <button type="submit" class="boton">Lo regalo yo</button>
+        </div>
+        <p class="dialogo-nota">Los novios van a ver tu nombre. El resto de los invitados solo ve que ya lo eligieron.</p>
+      </form>
+    </dialog>
 
     <section class="confirmar">
       <div class="confirmar-encaje" data-encaje-final></div>
