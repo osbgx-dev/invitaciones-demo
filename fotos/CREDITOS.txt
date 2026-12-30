@@ -1,0 +1,5 @@
+Fotos libres usadas en las demos
+
+boda-manos, boda-camino, boda-anillos: StockSnap.io, licencia CC0 (Jeremy Wong, Paul García Fotografía, Matt Bango).
+boda-lapacho: "Me copa el Lapacho", Papa Pic (Eldorado, Argentina), Wikimedia Commons, CC0.
+luna: "Moon nearside LRO", NASA / Lunar Reconnaissance Orbiter, dominio público. Girada 180° como se ve desde el hemisferio sur.

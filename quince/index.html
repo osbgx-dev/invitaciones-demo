@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Mis quince · Valentina</title>
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#070a1f">
+  <meta property="og:title" content="Mis quince · Valentina">
+  <meta property="og:description" content="Sábado 9 de octubre de 2027">
+  <link rel="preload" href="../fotos/luna-900.webp" as="image">
+  <script type="module" crossorigin src="../assets/quince-DG7IMrER.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/comun-BrHQn3Mi.js">
+  <link rel="modulepreload" crossorigin href="../assets/DrawSVGPlugin-DZx09RUE.js">
+  <link rel="stylesheet" crossorigin href="../assets/quince-Cq1pAseT.css">
+</head>
+<body>
+  <canvas class="cielo" data-cielo aria-hidden="true"></canvas>
+
+  <div class="telon" data-telon>
+    <canvas class="telon-luna" data-luna-telon aria-hidden="true"></canvas>
+    <p class="telon-nombre" data-telon-nombre></p>
+    <p class="telon-fecha" data-telon-fecha></p>
+    <button type="button" class="abrir" data-abrir>Abrir la invitación</button>
+  </div>
+
+  <main data-main>
+    <section class="portada">
+      <div class="luna-wrap">
+        <canvas class="luna" data-luna role="img"></canvas>
+      </div>
+      <p class="mis">Mis quince</p>
+      <h1 class="nombre" data-nombre></h1>
+      <p class="portada-fecha" data-fecha-texto></p>
+    </section>
+
+    <section class="esa-noche">
+      <p class="frase reveal" data-frase></p>
+      <div class="fases reveal" data-fases aria-hidden="true"></div>
+      <p class="fase-texto reveal" data-fase-texto></p>
+    </section>
+
+    <section class="cuenta">
+      <h2 class="titulo reveal">Faltan</h2>
+      <div class="cuenta-numeros reveal">
+        <div><span data-dias>0</span><small>días</small></div>
+        <div><span data-horas>0</span><small>horas</small></div>
+        <div><span data-minutos>0</span><small>minutos</small></div>
+      </div>
+    </section>
+
+    <section class="lugar">
+      <svg class="constelacion" data-constelacion viewBox="0 0 220 150" aria-hidden="true"></svg>
+      <h2 class="titulo reveal">Dónde</h2>
+      <p class="lugar-hora reveal" data-lugar-hora></p>
+      <p class="lugar-nombre reveal" data-lugar-nombre></p>
+      <p class="lugar-dir reveal" data-lugar-dir></p>
+      <a class="boton reveal" data-mapa target="_blank" rel="noopener">Cómo llegar</a>
+    </section>
+
+    <section class="programa">
+      <h2 class="titulo reveal">La noche</h2>
+      <div class="programa-wrap">
+        <svg class="programa-linea" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 2 100"><path d="M1 0V100"/></svg>
+        <ol class="programa-lista" data-programa></ol>
+      </div>
+    </section>
+
+    <section class="vestimenta">
+      <h2 class="titulo reveal">Vestimenta</h2>
+      <p class="reveal" data-vestimenta></p>
+      <ul class="paleta reveal" data-colores aria-label="Colores sugeridos"></ul>
+    </section>
+
+    <section class="regalos">
+      <h2 class="titulo reveal">Regalos</h2>
+      <p class="reveal" data-regalo></p>
+      <div class="alias reveal">
+        <p><strong data-alias></strong><span data-titular></span></p>
+        <button type="button" data-copiar>Copiar alias</button>
+      </div>
+    </section>
+
+    <section class="confirmar">
+      <p class="invitados reveal" data-invitados hidden></p>
+      <h2 class="titulo reveal">¿Venís?</h2>
+      <p class="reveal" data-confirmar-hasta></p>
+      <a class="boton reveal" data-confirmar target="_blank" rel="noopener">Confirmar por WhatsApp</a>
+      <button type="button" class="enlace reveal" data-calendario>Agregar al calendario</button>
+    </section>
+
+    <footer class="pie">
+      <p data-pie></p>
+    </footer>
+  </main>
+  <div class="aviso" role="status" aria-live="polite" data-aviso></div>
+</body>
+</html>
